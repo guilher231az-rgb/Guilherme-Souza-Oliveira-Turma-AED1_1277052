@@ -4,7 +4,7 @@ Nome       : <<<Guilherme Souza Oliveira>>>
 Linguagem  : C
 Problema   : https://judge.beecrowd.com/pt/problems/view/<<<1610.c>>>
 Data       : 08/12/2026
-Objetivo   :Objetivo ler T casos de teste, cada um com N documentos (vértices de 1 a N) e M dependências direcionadas A -> B, e determinar se existe pelo menos um ciclo (loop) que impeça concluir a tarefa.
+Objetivo   : ler T casos de teste, cada um com N documentos (vértices de 1 a N) e M dependências direcionadas A -> B, e determinar se existe pelo menos um ciclo (loop) que impeça concluir a tarefa.
 Dificuldade: <<< perceber que, em grafo direcionado, basta ter um nó já visitado antes não significa ciclo, alem de lembrar que as dependencias sao direcionadas e podem vir repetidas>>>
 Uso de IA  <<< revisar a lógica dos três estados na DFS de detecção de ciclo em grafos direcionados, conferir a alocação e liberação da lista de adjacência entre os casos de teste>>>
 ---------------------------------------------------------------------*/
