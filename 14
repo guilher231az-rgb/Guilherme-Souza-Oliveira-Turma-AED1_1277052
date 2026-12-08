@@ -6,7 +6,7 @@ Problema   : https://judge.beecrowd.com/pt/problems/view/<<<1082.c>>>
 Data       : 08/12/2026
 Objetivo   :Objetivo ler N grafos não direcionados com V vértices (sempre os primeiros V caracteres a partir de 'a') e E arestas bidirecionais, identificar cada componente conexo usando busca em profundidade (DFS), listar os vértices de cada componente em ordem crescente separados por vírgula (incluindo vírgula no fim da linha) e mostrar o total de componentes no formato exigido
 Dificuldade: <<< não deixar escapar nenhum detalhe específico da saída — como o # em Case #n:, a vírgula no fim de cada linha de componente e a linha em branco até depois do último caso, além de garantir que o grafo fosse tratado como não direcionado e os vértices saíssem em ordem crescente >>>
-Uso de IA  :rever a lógica da DFS nos componentes conexos e
+Uso de IA  : <<<rever a lógica da DFS nos componentes conexos e
  conferir a ordem dos nós >>>
 ---------------------------------------------------------------------*/
 #include <stdio.h>
